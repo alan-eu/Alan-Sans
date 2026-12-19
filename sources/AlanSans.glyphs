@@ -18,7 +18,9 @@ santé maladie
  ",
 "/dotaccentcomb.ss10/gravecomb.ss10/gravecomb.ss10/acutecomb.ss10/hungarumlautcomb.ss10/caroncomb.alt.ss10/circumflexcomb.ss10/caroncomb.ss10/brevecomb.ss10/tildecomb.ss10/commaturnedabovecomb.ss10/comma.ss10/commaaccentcomb.ss10/cedillacomb.ss10/dotaccentcomb.case.ss10/gravecomb.case.ss10/acutecomb.case.ss10/hungarumlautcomb.case.ss10/circumflexcomb.case.ss10/caroncomb.case.ss10/brevecomb.case.ss10/ringcomb.case.ss10/tildecomb.case.ss10/tildecomb.narrow.ss10",
 "/at.ss10",
-"/at.ss10/ampersand.ss10"
+"/at.ss10/ampersand.ss10",
+"aձճ",
+"աբգդեզէըթժիլխծկհձղճմյնշոչպջռսվտրցւփքօֆ/yi-arm.alt և"
 );
 axes = (
 {
@@ -977,7 +979,7 @@ stemValues = (
 236
 );
 userData = {
-GSCornerRadius = 126;
+GSCornerRadius = 66;
 GSOffsetHorizontal = 4;
 GSOffsetKeepCompatible = 1;
 GSOffsetMakeStroke = 1;
@@ -62845,7 +62847,7 @@ unicode = 1392;
 {
 export = 0;
 glyphname = "ja-arm";
-lastChange = "2026-07-31 17:29:09 +0000";
+lastChange = "2026-12-19 13:45:15 +0000";
 layers = (
 {
 layerId = "D8D2F0D2-8948-448B-99CD-378CDFD0E0AE";
@@ -62853,13 +62855,77 @@ width = 600;
 },
 {
 layerId = "83B83716-1CD1-47ED-B715-8773FED73F88";
-width = 600;
+shapes = (
+{
+closed = 1;
+nodes = (
+(334,248,l),
+(341,204,o),
+(320,177,o),
+(291,177,cs),
+(261,177,o),
+(242,205,o),
+(242,243,cs),
+(242,287,o),
+(267,334,o),
+(380,364,cs),
+(511,399,ls),
+(566,414,o),
+(606,445,o),
+(606,505,cs),
+(606,567,o),
+(565,605,o),
+(487,605,cs),
+(281,605,ls),
+(245,605,o),
+(233,622,o),
+(233,648,cs),
+(233,692,o),
+(200,719,o),
+(148,719,cs),
+(84,719,o),
+(36,678,o),
+(36,600,cs),
+(36,497,o),
+(120,440,o),
+(217,440,cs),
+(315,440,l),
+(286,463,l),
+(90,424,o),
+(13,331,o),
+(14,205,cs),
+(15,74,o),
+(100,-12,o),
+(211,-12,cs),
+(287,-12,o),
+(346,28,o),
+(374,106,c)
+);
+},
+{
+closed = 1;
+nodes = (
+(519,468,l),
+(303,468,l),
+(356,90,ls),
+(362,50,o),
+(368,20,o),
+(384,0,c),
+(604,0,l),
+(586,40,o),
+(572,97,o),
+(560,181,cs)
+);
+}
+);
+width = 618;
 },
 {
 layerId = "4AAC69C9-1214-421D-B40B-C5D0AE600922";
 width = 600;
 }
 );
+metricLeft = "=d";
 unicode = 1393;
 },
 {
@@ -63883,7 +63949,7 @@ unicode = 1405;
 {
 export = 0;
 glyphname = "vew-arm";
-lastChange = "2026-07-31 17:34:27 +0000";
+lastChange = "2026-12-19 13:47:35 +0000";
 layers = (
 {
 layerId = "D8D2F0D2-8948-448B-99CD-378CDFD0E0AE";
@@ -63919,7 +63985,7 @@ nodes = (
 );
 }
 );
-width = 600;
+width = 598;
 },
 {
 layerId = "83B83716-1CD1-47ED-B715-8773FED73F88";
